@@ -1,0 +1,6 @@
+{
+  "name": "EZA",
+  "description": "Plateforme de découverte de produits et de boutiques en République du Congo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
